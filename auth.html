@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تسجيل الدخول | مستشفى طوفان الأقصى</title>
+    <link rel="stylesheet" href="../css/auth.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>مستشفى طوفان الأقصى</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="about.html">عن المستشفى</a></li>
+                <li><a href="services.html">الخدمات</a></li>
+                <li><a href="departments.html">الأقسام</a></li>
+                <li><a href="contact.html">تواصل معنا</a></li>
+                <li><a href="auth.html" class="active">تسجيل الدخول</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="auth-container">
+
+            <!-- واجهة تسجيل الدخول -->
+            <form id="loginForm" class="form active">
+                <h2><i class="fas fa-sign-in-alt"></i> تسجيل الدخول</h2>
+
+                <select id="userType" required>
+                    <option value="">اختر نوع المستخدم</option>
+                    <option value="admin">مدير</option>
+                    <option value="doctor">طبيب</option>
+                    <option value="patient">مريض</option>
+                    <option value="staff">موظف</option>
+                </select>
+
+                <input type="email" id="loginEmail" placeholder="البريد الإلكتروني" required>
+                <input type="password" id="loginPassword" placeholder="كلمة المرور" required minlength="6">
+                <button type="submit">دخول</button>
+
+            </form>
+
+            
+
+           
+    <!-- الفوتر -->
+    <footer>
+        <p>&copy; 2025 مستشفى طوفان الأقصى. جميع الحقوق محفوظة.</p>
+    </footer>
+
+ 
+</body>
+
+</html>

@@ -1,0 +1,112 @@
+/* الخط العام */
+body {
+  font-family: "Cairo", sans-serif;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+  background: #f9f9f9;
+  color: #333;
+}
+
+/* الهيدر */
+header {
+  background: #005f73;
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 50px;
+}
+
+header .logo {
+  display: flex;
+  align-items: center;
+}
+
+header .logo img {
+  width: 60px;
+  margin-left: 15px;
+}
+
+header nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 20px;
+}
+
+header nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+header nav ul li a.active,
+header nav ul li a:hover {
+  border-bottom: 2px solid #fff;
+}
+
+/* المقدمة */
+.intro {
+  text-align: center;
+  padding: 50px 20px;
+  background: #e0f7fa;
+}
+
+.intro h2 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+/* المميزات */
+.features {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  padding: 40px 20px;
+}
+
+.feature {
+  background: #fff;
+  border-radius: 10px;
+  padding: 20px;
+  width: 250px;
+  text-align: center;
+  box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.feature:hover {
+  transform: translateY(-10px);
+}
+
+.feature i {
+  color: #005f73;
+  margin-bottom: 15px;
+}
+
+/* الفوتر */
+footer {
+  text-align: center;
+  background: #005f73;
+  color: #fff;
+  padding: 15px 0;
+  margin-top: 40px;
+}
+@media (max-width: 768px) {
+    body {
+        background-color: #39044c; /* تغيير لون الخلفية للأجهزة الأصغر */
+        font-size: 14px; /* تصغير حجم الخط */
+    }
+
+    .header {
+        flex-direction: column; /* تغيير اتجاه العناصر في الهيدر إلى عمودي */
+        align-items: center; /* توسيط العناصر */
+    }
+
+    .header .logo {
+        margin-bottom: 100px; /* إضافة مسافة سفلية للشعار */
+    }
+}
